@@ -1,4 +1,4 @@
-import { User2, Users2 } from "lucide-react";
+import { User, User2, Users2 } from "lucide-react";
 
 export const projects = [
   {
@@ -42,6 +42,28 @@ export const projects = [
   {
     id: 3,
     num: "03",
+    title: "Urabn Mart",
+    description:
+      "Type Script E-Commerce website. Fully responsive from mobile through desktop.",
+    tags: [
+      "Type Script",
+      "React + Vite",
+      "Tailwind CSS",
+      "Framer Motion",
+      "Lucide-React",
+    ],
+    category: ["web"],
+    team: "Solo",
+    Icon: User,
+    year: "2026",
+    featured: true,
+    wip: false,
+    github: "https://github.com/coffeeespresso343/urban-mart",
+    demo: "https://urban-mart-linn.vercel.app/",
+  },
+  {
+    id: 4,
+    num: "03",
     title: "DevTracker",
     description:
       "Personal productivity tracker for developers — log coding sessions, set daily goals, and visualize progress with charts.",
@@ -57,10 +79,10 @@ export const projects = [
   },
 
   {
-    id: 4,
+    id: 5,
     num: "04",
     title: "VORO",
-    description: "VORO - Men Fashion, E-Commerence website",
+    description: "VORO - Men Fashion, E-Commerce website",
     tags: ["HTML/CSS", "Spring Boot", "API", "MySQL"],
     category: ["api", "collab"],
     team: "Team of 3",
@@ -72,10 +94,10 @@ export const projects = [
     demo: null,
   },
   {
-    id: 5,
+    id: 6,
     num: "05",
     title: "Nexus Shop",
-    description: "E-Commerence Website",
+    description: "E-Commerce Website",
     tags: ["React", "Spring Boot"],
     category: ["web"],
     team: "Solo",
