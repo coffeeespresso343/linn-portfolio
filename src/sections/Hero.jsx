@@ -2,11 +2,9 @@ import { FileDown, MessageSquareCode } from "lucide-react";
 import StatCounter from "../components/StatCounter";
 import ProfileAvatar from "../components/ProfileAvatar";
 import Terminal from "../components/Terminal";
-import { useToast } from "../context/ToastContext";
+import cvFile from "../assets/cv.pdf";
 
 const Hero = () => {
-  const { showToast } = useToast();
-
   return (
     <section
       id="hero"
@@ -66,10 +64,8 @@ const Hero = () => {
 
           {/* Add CV Later */}
           <a
-            onClick={() =>
-              showToast("Sorry, This action cannot be work yet.", "info")
-            }
-            href="#"
+            href={cvFile}
+            download="linn-khant-cv.pdf"
             className="btn-ghost flex items-center justify-center gap-1.5"
           >
             <FileDown size={16} /> Download CV

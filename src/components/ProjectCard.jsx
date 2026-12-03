@@ -21,7 +21,7 @@ const ProjectCard = ({
                      before:bg-linear-to-r before:from-transparent before:via-accent/40 before:to-transparent
                      before:opacity-0 before:transition-opacity hover:before:opacity-100
                      ${featured ? "border-purple/35" : ""}
-                     ${wip ? "opacity-75" : ""}`}
+                     ${wip ? "opacity-85" : ""}`}
     >
       <span className="font-mono text-[0.63rem] text-accent tracking-[2px]">
         {num}
@@ -83,7 +83,7 @@ const ProjectCard = ({
           <a
             href={github}
             target="_blank"
-            className="flex items-center bg-bg2 border border-purple/40 rounded-full px-2 py-0.5 gap-1 font-mono text-[0.73rem] text-muted hover:text-accent hover:bg-purple/10 transition-colors"
+            className="flex items-center bg-bg2 px-2 py-0.5 gap-1 font-mono text-[0.73rem] text-muted hover:text-accent transition-colors"
           >
             <svg viewBox="0 0 24 24" fill="currentColor" className="h-4 w-4">
               <path d={siGithub.path} />

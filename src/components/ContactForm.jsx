@@ -97,7 +97,7 @@ const ContactForm = () => {
       } else if (errs.subject) subRef.current?.focus();
       else msgRef.current?.focus();
 
-      showToast("Please fix the highlighted fields.", "error");
+      // showToast("Please fix the highlighted fields.", "error");
       return;
     }
 

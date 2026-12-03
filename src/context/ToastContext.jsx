@@ -26,7 +26,7 @@ export function ToastProvider({ children }) {
   }, []);
 
   const showToast = useCallback(
-    (message, type = "info", duration = 5000) => {
+    (message, type = "info", duration = 3000) => {
       const id = Date.now() + Math.random();
       const timeout = window.setTimeout(() => {
         removeToast(id);

@@ -13,20 +13,23 @@ const SEQUENCES = [
     cmd: "ls ./skills",
     lines: [
       { text: "Java   Spring-Boot   MySQL   React", cls: "text-accent" },
-      { text: "JavaScript   OAuth   Git   Appwrite", cls: "text-accent" },
-      { text: "8 skills loaded", cls: "text-green-400" },
+      {
+        text: "JavaScript  TypeScript  OAuth   Git   Appwrite",
+        cls: "text-accent",
+      },
+      { text: "9 skills loaded", cls: "text-green-400" },
     ],
   },
   {
     cmd: "git log --oneline -4",
     lines: [
+      { text: "11f0c9e   feat: Urban Mart", cls: "text-yellow-400" },
       {
         text: "a3f8d2c  feat: Nexora Movie App",
-        cls: "text-yellow-400",
+        cls: "text-white/60",
       },
       { text: "9c21b1e  feat: Linn Cafe", cls: "text-white/60" },
-      { text: "4e7a093  feat: VORO Men Fashion", cls: "text-white/60" },
-      { text: "11f0c9e   feat: Urban Mart", cls: "text-white/60" },
+      { text: "4e7a093  feat: Linn German", cls: "text-white/60" },
     ],
   },
   {
