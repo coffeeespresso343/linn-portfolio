@@ -6,11 +6,7 @@ const Footer = () => {
     <footer className="border-t border-white/[0.07] bg-bg py-7">
       <div className="max-w-295 mx-auto px-10 md:px-14 flex flex-col md:flex-row items-center justify-between gap-4 flex-wrap">
         <div className="rounded-full flex items-center flex-row gap-2 justify-center">
-          <img
-            src={Logo}
-            alt="Linn Logo"
-            className="h-5 w-5 rounded-full ring ring-accent/60"
-          />
+          <img src={Logo} alt="Linn Logo" className="h-5 w-5" />
           <span className="font-display font-bold text-xs text-accent/90">
             Linn Khant
           </span>

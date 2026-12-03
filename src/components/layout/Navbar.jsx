@@ -9,7 +9,7 @@ const NAV_LINKS = [
   { href: "#projects", label: "Projects" },
   { href: "#education", label: "Education" },
   { href: "#collab", label: "Collab" },
-  { href: "#testimonials", label: "Reviews" },
+  // { href: "#testimonials", label: "Reviews" },
 ];
 
 const Navbar = () => {
@@ -58,7 +58,7 @@ const Navbar = () => {
         {/* Logo */}
         <div>
           <a href="#hero" className="flex items-center gap-3">
-            <div className="w-8 h-8 rounded-full overflow-hidden border border-accent/60">
+            <div className="w-8 h-8 rounded-full overflow-hidden ">
               <img src={Logo} alt="Linn Logo" className="hover:rotate-12" />
             </div>
             <span className="md:hidden lg:flex font-display font-bold text-lg bg-linear-to-r from-purple to-accent bg-clip-text text-transparent">

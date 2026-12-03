@@ -1,7 +1,6 @@
 import { QuoteIcon } from "lucide-react";
 import Stars from "./Stars";
 import Avatar from "./Avatar";
-import { siTelegram } from "simple-icons";
 import { useEffect, useState } from "react";
 
 const TestimonialCard = ({ testimonial, direction }) => {
@@ -57,23 +56,6 @@ const TestimonialCard = ({ testimonial, direction }) => {
             <p className="font-display font-bold text-[0.95rem] text-white truncate">
               {testimonial.name}
             </p>
-            {testimonial.telegram && (
-              <a
-                href={testimonial.telegram}
-                target="_blank"
-                rel="noreferrer"
-                className="text-accent/80 hover:text-accent transition-colors shrink-0"
-                title="telegram"
-              >
-                <svg
-                  viewBox="0 0 24 24"
-                  fill="currentColor"
-                  className="w-4 h-4 fill-current"
-                >
-                  <path d={siTelegram.path} />
-                </svg>
-              </a>
-            )}
           </div>
           <p className="text-accent text-[0.78rem] font-mono truncate">
             {testimonial.role}

@@ -20,11 +20,11 @@ function Counter({ target, label, decimals = 0, suffix = "" }) {
 const StatCounter = () => {
   return (
     <div className="flex items-center gap-7">
-      <Counter target={5} label="Projects Done" />
+      <Counter target={4} label="Projects Done" />
       <div className="w-px h-9 bg-white/7" />
-      <Counter target={8} label="Technologies" />
+      <Counter target={9} label="Technologies" />
       <div className="w-px h-9 bg-white/7" />
-      <Counter target={4} label="Team Projects" />
+      <Counter target={3} label="Team Projects" />
     </div>
   );
 };

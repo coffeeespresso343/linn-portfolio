@@ -26,7 +26,7 @@ export const skillCategories = [
     label: "Frontend",
     skills: [
       { name: "HTML / CSS", pct: 90 },
-      { name: "JavaScript", pct: 80 },
+      { name: "JavaScript / TypeScript", pct: 80 },
       { name: "React", pct: 79 },
       { name: "Tailwind CSS", pct: 85 },
     ],
@@ -37,7 +37,7 @@ export const skillCategories = [
     label: "Tools & DevOps",
     skills: [
       { name: "Git & GitHub", pct: 75 },
-      { name: "Docker", pct: 50 },
+      { name: "Supabase", pct: 50 },
       { name: "OAuth", pct: 40 },
       { name: "Appwrite Cloud", pct: 45 },
     ],

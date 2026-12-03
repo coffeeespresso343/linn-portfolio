@@ -1,4 +1,4 @@
-import Avatar from "../assets/avatar.jpg";
+import Avatar from "../assets/avatar.png";
 
 export default function ProfileAvatar({ size = 200 }) {
   return (
