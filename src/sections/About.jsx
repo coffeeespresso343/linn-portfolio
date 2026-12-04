@@ -74,9 +74,9 @@ const About = () => {
 
           {/* Profile card + ticker */}
           <FadeIn delay={120}>
-            <div className="card card-hover p-4 flex gap-4 items-center mb-4">
+            <div className="card card-hover p-4 flex flex-col items-start md:flex-row gap-4 mb-4">
               <div
-                className="w-17 h-17 rounded-full overflow-hidden shrink-0 
+                className="w-18 h-18 rounded-full overflow-hidden shrink-0 
               border-2 border-accent/28 bg-surface2"
               >
                 <ProfileAvatar size={68} />
@@ -85,7 +85,9 @@ const About = () => {
                 <h3 className="font-display font-bold text-[1rem]">
                   Linn Khant
                 </h3>
-                <p className="text-muted text-[0.8rem] mt-0.5">IT Student</p>
+                <p className="text-muted text-[0.8rem] mt-0.5">
+                  IT Student - ITPEC FE
+                </p>
                 <div className="mt-3 flex flex-col gap-1.5">
                   {INFO.map(({ id, Icon, label }) => (
                     <div

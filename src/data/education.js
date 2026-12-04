@@ -13,7 +13,7 @@ export const education = [
   {
     id: 2,
     period: "2022 — 2026",
-    badge: "LLB",
+    badge: "Degree",
     badgeType: "current",
     degree: "Bachelor of Laws (LLB)",
     school: "Dagon University of Distance Education, Yangon",

@@ -83,7 +83,7 @@
   html {
     scroll-behavior: smooth;
     scrollbar-width: thin;
-    scrollbar-color: #7c30ff #080810;
+    scrollbar-color: #00e5ff #080810;
   }
 
   html::-webkit-scrollbar {
@@ -91,7 +91,7 @@
   }
 
   html::-webkit-scrollbar-thumb {
-    background: #7c30ff;
+    background: #00e5ff;
     border-radius: 999px;
   }
 
