@@ -15,7 +15,7 @@ const SUBJECTS = [
   { value: "collab", label: "Project Collaboration" },
   { value: "discuss", label: "Code Discussion" },
   { value: "study", label: "Study Together" },
-  { value: "hire", label: "Job / Internship" },
+  { value: "hire", label: "Job" },
   { value: "other", label: "Other" },
 ];
 
@@ -188,10 +188,7 @@ const ContactForm = () => {
             htmlFor="senderEmail"
             className="font-mono text-[0.72rem] text-muted tracking-wide"
           >
-            Your Email *{" "}
-            <span className="text-[10px] text-muted/79">
-              (Real email address)
-            </span>
+            Your Email *
           </label>
           <div className="relative">
             <Mail

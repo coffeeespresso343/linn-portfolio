@@ -84,5 +84,5 @@ export const tickerItems = [
   "React",
   "System Design",
   "Networking",
-  "Security",
+  "Cyber Security",
 ];

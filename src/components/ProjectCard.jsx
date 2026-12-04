@@ -83,7 +83,7 @@ const ProjectCard = ({
           <a
             href={github}
             target="_blank"
-            className="flex items-center bg-bg2 px-2 py-0.5 gap-1 font-mono text-[0.73rem] text-muted hover:text-accent transition-colors"
+            className="flex items-center px-2 py-0.5 gap-1 font-mono text-[0.73rem] text-muted hover:text-accent transition-colors"
           >
             <svg viewBox="0 0 24 24" fill="currentColor" className="h-4 w-4">
               <path d={siGithub.path} />
